@@ -6,6 +6,7 @@ A personal collection of [Claude Code](https://claude.com/claude-code) agent ski
 
 | Skill | Description |
 | --- | --- |
+| [plain-english](skills/plain-english/SKILL.md) | Catches dense, over-qualified "AI voice" prose in docs. A fresh-context subagent flags passages instead of rewriting them, then three checks confirm a rewrite was a real cut and not a reword. |
 | [prompt-playbook](skills/prompt-playbook/SKILL.md) | Checklist methodology for writing, iterating on, and evaluating LLM/agent prompts — evals before edits, avoiding overfitting to old guardrails, tool use vs. instructions, and the generate-evaluate-repair loop. |
 
 ## Installing a skill
